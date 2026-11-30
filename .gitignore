@@ -3,3 +3,6 @@
 *.o
 build
 bin
+
+# Local experiment inputs and generated outputs
+/runs/
