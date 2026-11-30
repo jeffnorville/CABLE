@@ -1,0 +1,11 @@
+numpy
+pandas
+xarray
+netCDF4
+h5netcdf
+matplotlib
+nbformat
+nbclient
+ipykernel
+jupyterlab
+cdsapi>=0.7.7
